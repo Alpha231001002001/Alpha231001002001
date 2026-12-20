@@ -1,4 +1,8 @@
-## Hi there 👋
+# Dipanko Misra
+
+ECE undergraduate focused on Java, web development and interactive 3D graphics.
+
+[Interactive portfolio](https://alpha231001002001.github.io/JS-Projects/studio-house/) · [LinkedIn](https://www.linkedin.com/in/dipanko-misra-a06257354) · [Email](mailto:misradipanko@gmail.com)
 
 ## JS Project
 
